@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">APP BLOCKER</string>
+    <string name="accessibility_service_description">APP BLOCKER Accessibility Service monitors foreground application usage to enforce screen time limits and prevent digital distractions.</string>
+    <string name="device_admin_description">Enables APP BLOCKER device admin protection to prevent unauthorized removal during active focus sessions.</string>
+</resources>
